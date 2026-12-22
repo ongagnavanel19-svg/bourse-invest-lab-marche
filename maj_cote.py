@@ -47,18 +47,36 @@ def texte_pdf(data):
         subprocess.run(['pdftotext', '/tmp/boc.pdf', '-'], capture_output=True, text=True).stdout
 
 
+NOMS = ['Renaprov Finance', 'La Régionale Bank', 'BVMAC', 'All Share', 'SOCAPALM', 'SAFACAM', 'SEMC', 'BANGE', 'SCG-Ré',
+        'BGFI Holding Corporation', 'BGFI', 'BEAC', 'COSUMAF', 'CEMAC', 'EOG', 'ISIN', 'S.A.', 'SA', 'DG']
+
+
+def propre(t):
+    t = re.sub(r'\s*ISIN\s*#[^#]*#', '', t).strip(' .')
+    lettres = [c for c in t if c.isalpha()]
+    if lettres and sum(c.isupper() for c in lettres) / len(lettres) > 0.6:
+        t = t.lower()
+    for n in NOMS:
+        t = re.sub(r'(?<![\w])' + re.escape(sans_accents(n).lower()).replace('e', '[eé]') + r'(?![\w])', n, t, flags=re.I) if n.isupper() or ' ' in n or '-' in n else t
+    t = re.sub(r'(?i)la r[eé]gionale bank', 'La Régionale Bank', t)
+    return t[:1].upper() + t[1:]
+
+
 def avis_recents():
     try:
         html = telecharge('https://www.bvm-ac.org/avis-de-la-bvmac/').decode('utf-8', 'ignore')
     except Exception as e:
         print('avis indisponibles :', e); return []
     out = []
-    for titre in re.findall(r'<h3[^>]*>\s*(?:<a[^>]*>)?\s*(AVIS N°[^<]{10,220})', html)[:6]:
-        titre = re.sub(r'\s+', ' ', titre).strip()
-        sujet = re.sub(r'^AVIS N°\s*\S+\s*', '', titre)
-        sujet = sujet[0].upper() + sujet[1:] if sujet else titre
-        out.append({'d': '', 't': 'BVMAC : ' + sujet.replace('&#8211;', '–').replace('&#8217;', '’'), 's': titre.split(' ')[1] if ' ' in titre else '', 'm': 8})
-    return out
+    for titre in re.findall(r'<h3[^>]*>\s*(?:<a[^>]*>)?\s*(AVIS N°[^<]{10,220})', html):
+        titre = re.sub(r'\s+', ' ', titre).replace('&#8211;', '–').replace('&#8217;', '’').strip()
+        m = re.match(r'AVIS N°\s*(\d+)/(\d{4})\S*\s*(.*)', titre)
+        if not m: continue
+        num, an, sujet = int(m.group(1)), m.group(2), m.group(3)
+        sujet = re.sub(r'^(relatif|relative|portant)\s+(à|au|aux|a|sur)?\s*', '', sujet, flags=re.I)
+        out.append((int(an), num, {'d': 'Avis %03d/%s' % (num, an), 't': 'BVMAC : ' + propre(sujet), 's': 'Avis n° %03d/%s de la BVMAC, publié sur bvm-ac.org.' % (num, an), 'm': 8}))
+    out.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    return [x[2] for x in out[:6]]
 
 
 def main():
@@ -84,11 +102,8 @@ def main():
         av = avis_recents()
         if av:
             connus = {x['t'] for x in m.get('nouvelles', [])}
-            for a in av:
-                if a['t'] not in connus:
-                    a['d'] = '%d %s %d' % (d.day, MOIS[d.month - 1][:4] + '.' if len(MOIS[d.month - 1]) > 4 else MOIS[d.month - 1], d.year)
-                    m.setdefault('nouvelles', []).insert(0, a)
-            m['nouvelles'] = m['nouvelles'][:12]
+            neufs = [a for a in av if a['t'] not in connus]
+            m['nouvelles'] = (neufs + m.get('nouvelles', []))[:12]
         json.dump(m, open(chemin, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print('marche.json mis à jour au', m['date']); return
     print('rien de nouveau')
