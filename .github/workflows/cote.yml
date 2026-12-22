@@ -1,0 +1,20 @@
+name: Cote BVMAC
+on:
+  schedule:
+    - cron: '17 13 * * 1-5'
+    - cron: '47 17 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: python3 maj_cote.py
+      - run: |
+          git config user.name "cote-bvmac"
+          git config user.email "actions@users.noreply.github.com"
+          git add marche.json
+          git diff --cached --quiet || (git commit -m "Cote BVMAC $(date +%F)" && git push)
