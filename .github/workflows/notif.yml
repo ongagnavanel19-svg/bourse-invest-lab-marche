@@ -1,0 +1,18 @@
+name: Rappels du soir
+on:
+  schedule:
+    - cron: '47 17 * * *'   # 18 h 47 à Libreville, tous les jours
+  workflow_dispatch: {}
+jobs:
+  rappels:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pywebpush requests
+      - run: python notif.py
+        env:
+          ROBOT_PASSWORD: ${{ secrets.ROBOT_PASSWORD }}
+          VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
