@@ -1,0 +1,303 @@
+                                                               BULLETIN OFFICIEL DE LA COTE N° 2668 DU 28/12/2026
+
+
+
+
+BOURSE DES VALEURS MOBILIERES DE L’AFRIQUE CENTRALE
+            BULLETIN OFFICIEL DE LA COTE
+                         BULLETIN NUMERO 2668
+
+
+
+
+             BVMAC ALL SHARE INDEX
+                 BVMAC-AS                           1 091,93
+                 Variation jour                       -1,75%
+
+
+                            Evolution de l'indice
+                1120
+                1110
+                1100
+                1090
+                1080
+
+
+
+
+                                       Total
+                                         BVMAC-AS
+
+
+
+
+                                                                                                               1
+                                                                                                                                                                            BULLETIN OFFICIEL DE LA COTE N° 2668 DU 28/12/2026
+
+
+SYNTHESE DU MARCHE
+INSTRUMENTS                       Volume transigé                    Valeur transigée                        Nombre de transactions                  Nombre d'émetteurs
+ACTIONS                                      52                            2 666 000                                           9                                  8
+OBLIGATIONS                                   0                                  0                                             0                                  7
+TOTAL                                        52                            2 666 000                                           9                                  15
+
+
+PHYSIONOMIE DU MARCHE
+MARCHE DES ACTIONS
+                                                                    Cours précédent                           Séance de cotation                                         Cours du jour                                 Cours de     Cours depuis janvier
+                                                                                                                                                                                                                                                             Variation
+                                                  Nom court de                                                                                                                                                       référence de
+ Désignation de l'émetteur      Code ISIN   Mnemo                                                                                   Nbr                                                                                                                     de l'année
+                                                   l'émetteur                              Volume Volume Volume                                                                                                        la séance
+                                                                   Cours       Date                               Valeur transigée de Statut    Ouver.    Clôt.        Seuil Haut        Seuil Bas   Variation %                    Haut         Bas       précédente
+                                                                                          demandé offert transigé                                                                                                       suivante
+                                                                                                                                   trans
+SOCIETE DES EAUX MINERALES
+                             CM0000010009   SEMC    SEMC            53 000   24/12/2026         0      123         0               0   0   NC    53 000    53 000         58 300            47 700           0,00%        53 000 53 000           48 200         8,16
+DU CAMEROUN
+SOCIETE AFRICAINE FORESTIERE
+                             CM0000010017   SAF     SAFACAM         38 000   24/12/2026       117      190       18         684 000    3 PEq     38 000    38 000         41 800            34 200           0,00%        38 000 39 000           30 000        26,67
+ET AGRICOLE DU CAMEROUN
+SOCIETE CAMEROUNAISE DE
+                             CM0000010025   SOCAP   SOCAPALM        48 500   24/12/2026        41 1 909          24       1 152 000    3 PEq     48 500    48 000        53 350            43 650           -1,03%        48 000 55 001           48 000        -1,23
+PALMERAIE
+
+LA REGIONALE EPARGNE CREDIT CM0000010041    REG     LA REGIONALE    33 750   24/12/2026         0       70         0               0   0   NC    33 750    33 750         37 125            30 375           0,00%        33 750 42 000           33 750       -19,64
+
+BANCO NACIONAL DE GUINEA
+                             GQ0000010050   BANGE   BANGE          228 085   24/12/2026         0      316         0               0   0   NC   228 085   228 085        250 894          205 277            0,00%      228 085 228 085         223 255          0,00
+ECUATORIAL
+SOCIETE COMMERCIALE
+                             GA0000010066   SCGRE   SCG-Re          19 900   24/12/2026         0      159         0               0   0   NC    19 900    19 900         21 890            17 910           0,00%        19 900 21 500           19 571        -7,44
+GABONAISE DE REASSURANCE
+
+BGFI HOLDING CORPORATION GA0000010074       BHC     BGFI HC         86 000   24/12/2026       181      556       10         830 000    3 PEq     86 000    83 000         94 600            77 400          -3,49%        83 000 93 051           81 000             -
+
+RENAPROV FINANCE S.A         CM0000010082   RENAP   RENAPROV        21 500   24/12/2026        51        0         0               0   0   NC    21 500    21 500         23 650            19 350           0,00%        21 500 21 500           21 500             -
+
+                                                                                               Total             52       2 666 000    9
+
+
+
+
+                                                                                                                                                                                                                                                                    2
+                                                                                                                                                                 BULLETIN OFFICIEL DE LA COTE N° 2668 DU 28/12/2026
+
+
+MARCHE DES OBLIGATIONS
+OBLIGATIONS DES ETATS
+
+                                                                               Cours précédent                                                       Séance de cotation                                      Cours du jour                 Cours de
+                                                                                                                            Coupon
+                                                                                                            Nominal (j+3)                                                                                                                 référence
+  Désignation de                                                                                                           couru (j+3)
+                        Désignation du titre     Code ISIN   Mnemo                                              au                                                                                                                       de la séance
+   l'émetteur                                                                        Cours    Cours en                         au      Volume Volume Volume      Valeur         Nbr de                        Seuil   Seuil
+                                                                        Date                                31/12/2026                                                                 Statut Ouver. Clôt.                     Variation suivante en
+                                                                                     en %      FCFA                       31/12/2026 demandé offert transigé    transigée        trans                        Haut     Bas                   FCFA
+
+ETAT DU CAMEROUN ECMR 6.25% NET 2022-2029      CM0000020305 ECMR6 24/12/2026 100,00              6 000,00    6 000,000      223,97         0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00%    6 000,00
+ETAT DU GABON      EOG 6.25% NET 2022-2028     GA0000020313 EGA07 24/12/2026 100,00              4 000,00    4 000,000       41,10         0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00%    4 000,00
+ETAT DU TCHAD      EOTD 6.5% NET 2022-2027     TD0000020331 ETD01    24/12/2026 100,00           5 000,00    2 500,000         0,45        0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00%    5 000,00
+ETAT DU CAMEROUN ECMR 6.00% NET 2023-2027      CM0000020362 ECMR8 24/12/2026 100,00              5 000,00    5 000,000      156,99         0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00%    5 000,00
+ETAT DU CAMEROUN ECMR 6.75% NET 2023-2029      CM0000020370 ECMR9 24/12/2026 100,00 10 000,00 10 000,000                    353,22         0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU CAMEROUN ECMR 7.25% NET 2023-2031      CM0000020388 ECM10 24/12/2026          99,00      9 900,00 10 000,000        379,38         0          0     0               0       0 NC      99,00   99,00 104,94     93,06      0,00%    9 900,00
+ETAT DU GABON      EOG 6.25% NET 2023-2028     GA0000020396 EGA08 24/12/2026          96,00      4 800,00    5 000,000      144,69         0          0     0               0       0 NC      96,00   96,00 101,76     90,24      0,00%    4 800,00
+ETAT DU GABON      EOG 6% NET 2024-2027        GA0000020487 EGA09 24/12/2026 100,00 10 000,00 10 000,000                    455,34         0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU GABON      EOG 6,5% NET 2024-2029      GA0000020495 EGA10 24/12/2026 100,00 10 000,00 10 000,000                    493,29         0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU GABON      EOG 7,5% NET 2024-2031      GA0000020503 EGA11 24/12/2026 100,00 10 000,00 10 000,000                    569,18         1          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU GABON      EOG MT 6,60% NET 2024-2027 GA0000020511 EGA12 24/12/2026           98,00      4 900,00    5 000,000      165,45         0          0     0               0       0 NC      98,00   98,00 103,88     92,12      0,00%    4 900,00
+ETAT DU GABON      EOG MT 6,75% NET 2024-2028 GA0000020529 EGA13 24/12/2026 100,00 10 000,00 10 000,000                     338,42         0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU GABON      EOG MT 7% NET 2024-2030     GA0000020537 EGA14 24/12/2026 100,00 10 000,00 10 000,000                    350,96         0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU GABON      EOG MT 6,6% NET 2024-2027-II GA0000020552 EGA15 24/12/2026         97,00      9 700,00    5 000,000         0,90        0          0     0               0       0 NC      97,00   97,00 102,82     91,18      0,00%    9 700,00
+ETAT DU GABON      EOG MT 6,75% NET 2024-2028-IIGA0000020560 EGA16 24/12/2026         97,00      9 700,00 10 000,000           1,85        1          0     0               0       0 NC      97,00   97,00 102,82     91,18      0,00%    9 700,00
+ETAT DU GABON      EOG MT 7,00% NET 2024-2030-IIGA0000020578 EGA17 24/12/2026 100,00 10 000,00 10 000,000                      1,92        1          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU GABON      EOG 5,6% NET 2025-2027      GA0000020594 EGA18 24/12/2026 100,00 10 000,00 10 000,000                    414,25         0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU GABON      EOG 6% NET 2025-2028        GA0000020602 EGA19 24/12/2026 100,00 10 000,00 10 000,000                    443,84         0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU GABON      EOG 5,6% NET 2025-2027 II   GA0000020636 EGA20 24/12/2026 100,00 10 000,00 10 000,000                    139,62         2          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU GABON      EOG 6% NET 2025-2028 II     GA0000020644 EGA21 24/12/2026 100,00 10 000,00 10 000,000                    149,59         2          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU GABON      EOG 6.00% NET 2026-2029     GA0000020651 EGA22 24/12/2026 100,00 10 000,00 10 000,000                    486,58         0      40 000    0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+ETAT DU GABON      EOG 6.50% NET 2026-2030     GA0000020669 EGA23 24/12/2026 100,00 10 000,00 10 000,000                    527,12         0          0     0               0       0 NC     100,00 100,00 106,00      94,00      0,00% 10 000,00
+                                                                                                                                          Total             0               0       0
+
+
+
+
+                                                                                                                                                                                                                                                   3
+                                                                                                                                                                                      BULLETIN OFFICIEL DE LA COTE N° 2668 DU 28/12/2026
+
+OBLIGATIONS REGIONALES
+                                                                                                                                                                                                                                                                           Cours de
+                                                                             Cours précédent                                                                       Séance de cotation                                                   Cours du jour
+Désignation                                                                                                 Nominal (j+3)   Coupon                                                                                                                                       référence de
+    de            Désignation du titre        Code ISIN    Mnemo                                                au        couru (j+3) au                                                                                                                                   la séance
+l'émetteur                                                                        Cours en     Cours en     31/12/2026 31/12/2026 Volume            Volume         Volume                                 Nbr                             Seuil      Seuil                suivante en
+                                                                      Date                                                                                                        Valeur transigée             Statut Ouver      Clôt                        Variation
+                                                                                     %          FCFA                                     demandé     offert        transigé                              trans                            Haut        Bas                     FCFA
+
+BDEAC         BDEAC 5.45% NET 2020 - 2027 CG0000020220 EBD01       24/12/2026 100,00                4000      2000,000              0         0               0               0                      0       0 NC       100,00 100,00 106,00         94,00       0,00%       4 000,00
+BDEAC         BDEAC 5.6% NET 2021-2028     CG0000020261 EBD02      24/12/2026       99,00           3960      4000,000          14,12         0               0               0                      0       0 NC        99,00   99,00 104,94        93,06       0,00%       3 960,00
+BDEAC         BDEAC 6% NET 2022-2029       CG0000020329 EBD03      24/12/2026       99,00           7920      6000,000           0,99         0               0               0                      0       0 NC        99,00   99,00 104,94        93,06       0,00%       7 920,00
+BDEAC         BDEAC 6,20% NET 2024-2031    CG0000020469 EBD04      24/12/2026 100,00             10000       10000,000        482,41          0               0               0                      0       0 NC       100,00 100,00 106,00         94,00       0,00%      10 000,00
+BDEAC         BDEAC 5,95% NET 2024-2029    CG0000020436 EBD05      24/12/2026 100,65             10065       10000,000        462,96          0            271                0                      0       0 NC       100,65 100,65 106,69         94,61       0,00%      10 065,00
+BDEAC         BDEAC 4,70% NET 2024-2027    CG0000020444 EBD06      24/12/2026 100,00             10000       10000,000        365,70          0               0               0                      0       0 NC       100,00 100,00 106,00         94,00       0,00%      10 000,00
+                                                                                                                                               Total                          0                      0       0
+
+
+OBLIGATIONS PRIVEES
+
+                                                                                                                                                                                                                                                                             Cours de
+                                                                                                  Cours précédent                                                 Séance de cotation                                                       Cours du jour
+                                                                                                                            Nominal    Coupon                                                                                                                               référence
+ Désignation de l'émetteur          Désignation du titre        Code ISIN     Mnemo                                         (j+3) au couru (j+3) au                                                                                                                        de la séance
+                                                                                                           Cours Cours en 31/12/2026 31/12/2026 Volume Volume Volume Valeur                                   Nbr                            Seuil      Seuil              suivante en
+                                                                                             Date                                                                                                                  Statut Ouver. Clôt.                           Variation     FCFA
+                                                                                                           en %    FCFA                             demandé offert transigé transigée                        trans                           Haut        Bas
+
+ALIOS FINANCE                ALIOS 6.5% BRUT 2023-2028       CM0000020412 AFC03         24/12/2026         100,00      5000     5000,000       121,99              0          0         0                0       0 NC     100,00 100,00 106,00           94,00      0,00%      5000,00
+ACEP CAMEROUN                ACEP 7% BRUT 2024-2027          CM0000020545 ACEP1         24/12/2026         100,00      6000     4000,000            0,00           0          0         0                0       0 NC     100,00 100,00 106,00           94,00      0,00%      6000,00
+SNPC                         SNPC 6,5% NET 2024-2029         CG0000020584 SNPC1         24/12/2026         100,00      8000     6000,000            0,00           0          0         0                0       0 NC     100,00 100,00 106,00           94,00      0,00%      8000,00
+ALIOS FINANCE                ALIOS-05 6% BRUT 2025-2028      CM0000020610 AFC05         24/12/2026         100,00      7000     7000,000           62,14           0      17700         0                0       0 NC     100,00 100,00 106,00           94,00      0,00%      7000,00
+ALIOS FINANCE                ALIOS-06 7% BRUT 2025-2030      CM0000020628 AFC06         24/12/2026         100,00   8333,33     8333,333           86,30           0          0         0                0       0 NC     100,00 100,00 106,00           94,00      0,00%      8333,33
+                                                                                                                                                                  Total                0                 0       0
+
+
+
+
+                                                                                                                                                                                                                                                                                     4
+                                                                                                                                            BULLETIN OFFICIEL DE LA COTE N° 2668 DU 28/12/2026
+
+
+CAPITALISATION BOURSIERE ET ENCOURS DES TITRES DE DETTES
+MARCHE DES ACTIONS : 8 EMETTEURS INSCRITS A LA COTE
+                                                                           Volume des titres            Dernier dividende payé                                                          Capitalisation boursière
+Désignation de                            Nom court de    Cours de                                                                      Liquidité des Bénéfice net
+                     Code ISIN    Mnemo                                                                                                                                PER
+ l'émetteur                                l'émetteur      clôture    Flottant coté    Global     Montant    Année         Date      titres ( sur 3 mois) par action             Flottante cotée           Globale
+
+SEMC             CM0000010009    SEMC     SEMC            53 000,00        38 367       192 473    800,00      2025     25/06/2026               0,00             -          -     2 033 451 000        10 201 069 000
+SAFACAM          CM0000010017    SAF      SAFACAM         38 000,00      248 400      1 242 000 2 200,00       2025     20/07/2026               0,00             -          -     9 439 200 000        47 196 000 000
+SOCAPALM         CM0000010025    SOCAP    SOCAPALM        48 000,00      787 080      4 575 789 2 325,00       2025     20/07/2026               0,00             -          -    37 779 840 000       219 637 872 000
+LA REGIONALE     CM0000010041    REG      LA REGIONALE    33 750,00        72 089     1 012 536    894,00      2023     18/09/2024               0,00             -          -     2 433 003 750        34 173 090 000
+BANGE            GQ0000010050    BANGE    BANGE          228 085,00        50 000       558 960 4 830,00       2025     31/07/2026               0,00             -          -    11 404 250 000       127 490 391 600
+SCG-Re           GA0000010066    SCGRE    SCG-Re          19 900,00      300 000      1 500 000    433,16      2024     22/10/2025               0,00             -          -     5 970 000 000        29 850 000 000
+BGFI HC          GA0000010074    BHC      BGFI HC         83 000,00      566 561 14 728 385 2 500,00           2025     18/05/2026               0,00             -          -    47 024 563 000 1 222 455 955 000
+
+RENAPROV         CM0000010082    RENAP    RENAPROV        21 500,00        58 919       558 919                                                  0,01             -          -     1 266 758 500        12 016 758 500
+                                                                                                                                                                       Total     117 351 066 250 1 703 021 136 100
+
+
+
+
+                                                                                                                                                                                                                     5
+                                                                                                                                                     BULLETIN OFFICIEL DE LA COTE N° 2668 DU 28/12/2026
+
+
+MARCHE DES OBLIGATIONS : 33 LIGNES OBLIGATAIRES
+OBLIGATIONS ETATS
+                                                                                                                                                                      Échéance
+                                                                                                                                                                            Date                                Taux de
+  Désignation de                                                       Taux    Date 1ère                   Nombre de              Cours                                             Encours calculé à ce Rend
+                        Désignation du titre      Code ISIN   Mnemo                         Montant levé                Nominal         Mat Amortiss Périod Date de la théorique de                            rotation
+   l'émetteur                                                         facial    cotation                   titres cotés           en %                      précédente                     jour           net
+                                                                                                                                                                        l'échéance                            (Liquidité)
+                                                                                                                                                             échéance
+                                                                                                                                                                          suivante
+ETAT DU CAMEROUN ECMR 6.25% NET 2022-2029 CM0000020305 ECMR6          6,25     28/09/2022 235 000 000 000 23 500 000 6 000        100,00   7   CONSTANT   AN   27/05/2026   27/05/2027    141 000 000 000    6,3   0
+ETAT DU GABON       EOG 6.25% NET 2022-2028     GA0000020313 EGA07    6,25     26/01/2023 175 000 000 000 17 500 000 4 000        100,00   6   CONSTANT   AN   01/11/2026   01/11/2027     70 000 000 000    6,3   0
+ETAT DU TCHAD       EOTD 6.5% NET 2022-2027     TD0000020331 ETD01     6,5     24/03/2023 100 000 000 000 10 000 000 5 000        100,00   5   CONSTANT   AN   30/12/2025   30/12/2026     50 000 000 000    6,5   0
+ETAT DU CAMEROUN ECMR 6.00% NET 2023-2027 CM0000020362 ECMR8            6      23/11/2023 61 514 680 000   6 151 468   5 000      100,00   4   CONSTANT   AN   23/06/2026   23/06/2027     30 757 340 000    6,0   0
+ETAT DU CAMEROUN ECMR 6.75% NET 2023-2029 CM0000020370 ECMR9          6,75     23/11/2023 25 052 520 000   2 505 252   10 000     100,00   6   CONSTANT   AN   23/06/2026   23/06/2027     25 052 520 000    6,8   0
+ETAT DU CAMEROUN ECMR 7.25% NET 2023-2031 CM0000020388 ECM10          7,25     23/11/2023 11 032 250 000   1 103 225   10 000     99,00    8   CONSTANT   AN   23/06/2026   23/06/2027     10 921 927 500    7,2   0
+ETAT DU GABON       EOG 6.25% NET 2023-2028     GA0000020396 EGA08    6,25     30/12/2024 154 605 500 000 15 460 550 5 000        96,00    5   CONSTANT   AN   15/07/2026   15/07/2027     74 210 640 000    6,2   0
+ETAT DU GABON       EOG 6% NET 2024-2027        GA0000020487 EGA09      6      30/12/2024 109 889 950 000 10 988 995 10 000       100,00   3    IN FINE   AN   29/03/2026   29/03/2027    109 889 950 000    6,0   0
+ETAT DU GABON       EOG 6,5% NET 2024-2029      GA0000020495 EGA10     6,5     30/12/2024 8 272 950 000    827 295     10 000     100,00   5   CONSTANT   AN   29/03/2026   29/03/2027      8 272 950 000    6,5   0
+ETAT DU GABON       EOG 7,5% NET 2024-2031      GA0000020503 EGA11     7,5     30/12/2024 50 945 040 000   5 094 504   10 000     100,00   7   CONSTANT   AN   29/03/2026   29/03/2027     50 945 040 000    7,5   0
+ETAT DU GABON       EOG MT 6,60% NET 2024-2027GA0000020511 EGA12       6,6     30/12/2024 46 629 860 000   4 662 986   5 000      98,00    3   CONSTANT   AN   01/07/2026   01/07/2027     22 848 631 400    6,6   0
+ETAT DU GABON       EOG MT 6,75% NET 2024-2028GA0000020529 EGA13      6,75     30/12/2024 120 300 000      12 030      10 000     100,00   4   CONSTANT   AN   01/07/2026   01/07/2027        120 300 000    6,8   0
+ETAT DU GABON       EOG MT 7% NET 2024-2030     GA0000020537 EGA14      7      30/12/2024 1 691 350 000    169 135     10 000     100,00   6   CONSTANT   AN   01/07/2026   01/07/2027      1 691 350 000    7,0   0
+ETAT DU GABON       EOG MT 6,6% NET 2024-2027-IIGA0000020552 EGA15     6,6     30/05/2025 66 249 570 000   6 624 957   10 000     97,00    3   CONSTANT   AN   30/12/2025   30/12/2026     64 262 082 900    6,6   0
+ETAT DU GABON       EOG MT 6,75% NET 2024-2028-II
+                                              GA0000020560 EGA16      6,75     30/05/2025 356 230 000      35 623      10 000     97,00    4   CONSTANT   AN   30/12/2025   30/12/2026        345 543 100    6,7   0
+ETAT DU GABON       EOG MT 7,00% NET 2024-2030-II
+                                              GA0000020578 EGA17        7      30/05/2025 13 459 960 000   1 345 996   10 000     100,00   6   CONSTANT   AN   30/12/2025   30/12/2026     13 459 960 000    7,0   0
+ETAT DU GABON       EOG 5,6% NET 2025-2027      GA0000020594 EGA18     5,6     23/02/2026 63 318 040 000   6 331 804   10 000     100,00   2    IN FINE   AN   05/04/2026   05/04/2027     63 318 040 000    5,6   0
+ETAT DU GABON       EOG 6% NET 2025-2028        GA0000020602 EGA19      6      23/02/2026 56 592 680 000   5 659 268   10 000     100,00   3    IN FINE   AN   05/04/2026   05/04/2027     56 592 680 000    6,0   0
+ETAT DU GABON       EOG 5,6% NET 2025-2027 II   GA0000020636 EGA20     5,6     18/05/2026 85 216 350 000   8 521 635   10 000     100,00   2    IN FINE   AN   01/10/2026   01/10/2027     85 216 350 000    5,6   0
+ETAT DU GABON       EOG 6% NET 2025-2028 II     GA0000020644 EGA21      6      18/05/2026 21 262 410 000   2 126 241   10 000     100,00   3    IN FINE   AN   01/10/2026   01/10/2027     21 262 410 000    6,0   0
+ETAT DU GABON       EOG 6.00% NET 2026-2029     GA0000020651 EGA22      6      03/11/2026 157 170 320 000 15 717 032 10 000       100,00   3    IN FINE   AN   10/03/2026   10/03/2027    157 170 320 000    6,0   0
+ETAT DU GABON       EOG 6.50% NET 2026-2030     GA0000020669 EGA23     6,5     03/11/2026 16 353 500 000   1 635 350   10 000     100,00   4    IN FINE   AN   10/03/2026   10/03/2027     16 353 500 000    6,5   0
+                                                                                                                                                                            Total        1 073 691 534 900
+
+
+
+
+                                                                                                                                                                                                                       6
+                                                                                                                                                                      BULLETIN OFFICIEL DE LA COTE N° 2668 DU 28/12/2026
+
+
+OBLIGATIONS REGIONALES
+                                                                                                                                                                                         Échéance
+Désignation                                                                                                                                                                                        Date                                Taux de
+                                                                     Taux     Date 1ère                        Nombre de            Cours                                          Date de la              Encours calculé à ce Rend
+    de            Désignation du titre          Code ISIN   Mnemo                             Montant levé                  Nominal       Mat           Amortiss       Périod                 théorique de                            rotation
+                                                                    facial     cotation                        titres cotés         en %                                          précédente                      jour           net
+l'émetteur                                                                                                                                                                                     l'échéance                            (Liquidité)
+                                                                                                                                                                                   échéance
+                                                                                                                                                                                                 suivante
+  BDEAC       BDEAC 5.45% NET 2020 - 2027 CG0000020220 EBD01        5,45     03/02/2021      106 791 920 000   10 679 192          4 000 100,00     7   CONSTANT        AN        31/12/2025     31/12/2026     42 716 768 000   5,45     0
+
+  BDEAC       BDEAC 5.6% NET 2021-2028        CG0000020261 EBD02     5,6     11/03/2022      114 873 410 000   11 487 341          4 000    99,00   7   CONSTANT        AN        08/12/2026     08/12/2027     45 489 870 360   5,59     0
+
+  BDEAC       BDEAC 6% NET 2022-2029          CG0000020329 EBD03      6      15/02/2023      110 856 330 000   11 085 633          8 000    99,00   7   CONSTANT        AN        30/12/2025     30/12/2026     87 798 213 360   5,99     2
+
+  BDEAC       BDEAC 6,20% NET 2024-2031 CG0000020469 EBD04           6,2     07/08/2024       23 615 870 000      2 361 587     10 000      100     7   CONSTANT        AN        22/03/2026     22/03/2027     23 615 870 000   6,2      0
+
+  BDEAC       BDEAC 5,95% NET 2024-2029 CG0000020436 EBD05          5,95     07/08/2024       15 386 850 000      1 538 685     10 000      100,7   5   CONSTANT        AN        22/03/2026     22/03/2027     15 486 864 525   5,96     0
+
+  BDEAC       BDEAC 4,70% NET 2024-2027 CG0000020444 EBD06           4,7     07/08/2024       15 766 990 000      1 576 699     10 000      100     3       IN FINE     AN        22/03/2026     22/03/2027     15 766 990 000   4,7      0
+
+                                                                                                                                                                                                  Total :      230 874 576 245
+
+
+OBLIGATIONS PRIVEES
+                                                                                                                                                                                            Échéance
+
+                                                                                                                                                                                         Date                                Taux de
+Désignation de                                                                Taux    Date 1ère                     Nombre de                  Cours                                             Encours calculé à ce Rend
+                       Désignation du titre           Code ISIN    Mnemo                           Montant levé                    Nominal           Mat Amortiss Périod Date de la théorique de                            rotation
+ l'émetteur                                                                  facial    cotation                     titres cotés               en %                      précédente                     jour          brut
+                                                                                                                                                                                     l'échéance                            (Liquidité)
+                                                                                                                                                                          échéance
+                                                                                                                                                                                       suivante
+
+ALIOS FINANCE    ALIOS 6.5% BRUT 2023-2028         CM0000020412    AFC03      6,5     05/02/2024    3 473 030 000     347 303        5000      100,00   5     CONSTANT     SEM      16/08/2026    16/02/2027      1 736 515 000 6,50      0
+
+ACEP CAMEROUN ACEP 7% BRUT 2024-2027               CM0000020545    ACEP1       7      08/04/2025    5 000 000 000     500 000        6000      100,00   3     CONSTANT     SEM      30/06/2026    31/12/2026      3 000 000 000 7,00      0
+
+SNPC             SNPC 6,5% NET 2024-2029           CG0000020584    SNPC1      6,5     15/10/2025   32 086 000 000   3 208 600        8000      100,00   5     CONSTANT       AN     31/12/2025    31/12/2026     25 668 800 000 6,50      0
+
+ALIOS FINANCE    ALIOS-05 6% BRUT 2025-2028        CM0000020610    AFC05       6      19/12/2025    2 873 000 000     287 300        7000      100,00   3     CONSTANT TRIM         07/11/2026    07/02/2027      2 011 100 000 6,00      0
+
+ALIOS FINANCE    ALIOS-06 7% BRUT 2025-2030        CM0000020628    AFC06       7      19/12/2025    6 129 550 000     612 955      8333,333 100,00      5     CONSTANT TRIM         07/11/2026    07/02/2027      5 107 956 290 7,00      0
+
+                                                                                                                                                                                                    Total:     37 524 371 290
+
+
+
+
+                                                                                                                                                                                           Total des encours 1 342 090 482 435
+
+
+
+
+                                                                                                                                                                                                                                              7
+                                                                                                                                                        BULLETIN OFFICIEL DE LA COTE N° 2668 DU 28/12/2026
+
+
+                                            COMMENTAIRES DU BULLETIN OFFICIEL DE LA COTE N° 2668 DU 28 DECEMBRE 2026
+
+La Bourse des Valeurs Mobilières de l’Afrique Centrale a clôturé sa séance de cotation du 28 décembre 2026.
+La cotation se tient tous les jours ouvrés de la semaine de lundi à vendredi pour l’ensemble des valeurs inscrites à la cote de la BVMAC.
+
+FAITS MARQUANTS DU COMPARTIMENT « ACTIO
