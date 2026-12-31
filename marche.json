@@ -1,9 +1,9 @@
 {
- "date": "2026-12-30",
- "ref": "bulletin officiel BVMAC n° 2670 du 30 décembre 2026",
- "indice": 1111.41,
- "cap": 1749.49,
- "capDate": "2026-12-30",
+ "date": "2026-12-31",
+ "ref": "bulletin officiel BVMAC n° 2671 du 31 décembre 2026",
+ "indice": 1106.14,
+ "cap": 1734.77,
+ "capDate": "2026-12-31",
  "cours": {
   "SOCAPALM": 48500,
   "BANGE": 228085,
@@ -11,11 +11,41 @@
   "SAFACAM": 38000,
   "SCGRE": 19900,
   "SEMC": 53000,
-  "BGFI": 86000,
+  "BGFI": 85000,
   "RENAP": 21500
  },
  "societes": [],
  "nouvelles": [
+  {
+   "d": "Avis 080/2026",
+   "t": "BVMAC : Resultat de la première cotation « emf bamboo 7,25% brut 2026-2029 »",
+   "s": "Avis n° 080/2026 de la BVMAC, publié sur bvm-ac.org.",
+   "m": 8
+  },
+  {
+   "d": "Avis 079/2026",
+   "t": "BVMAC : La première cotation de l’obligation « emf bamboo 7,25% brut 2026-2029 »",
+   "s": "Avis n° 079/2026 de la BVMAC, publié sur bvm-ac.org.",
+   "m": 8
+  },
+  {
+   "d": "Avis 078/2026",
+   "t": "BVMAC : Publication de la decision cad/03-12-2026/08 du comite d’admission et de developpement sur la demande d’abondement du flottant cote des actions de la societe « BGFI Holding Corporation »",
+   "s": "Avis n° 078/2026 de la BVMAC, publié sur bvm-ac.org.",
+   "m": 8
+  },
+  {
+   "d": "Avis 077/2026",
+   "t": "BVMAC : Publication de la decision cad/03-12-2026/07 du comite d’admission et de developpement sur la demande d’admission a la cote des titres obligataires d’alios finance denommes « alios-07 6,60% br",
+   "s": "Avis n° 077/2026 de la BVMAC, publié sur bvm-ac.org.",
+   "m": 8
+  },
+  {
+   "d": "Avis 076/2026",
+   "t": "BVMAC : Publication de la decision cad/03-12-2026/06 du comite d’admission et de developpement sur la demande d’admission a la cote des titres obligataires de bamboo denommes « emf bamboo 7,25% brut 2",
+   "s": "Avis n° 076/2026 de la BVMAC, publié sur bvm-ac.org.",
+   "m": 8
+  },
   {
    "d": "Avis 075/2026",
    "t": "BVMAC : Calendrier de cotation 2027",
